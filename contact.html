@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bean & Brew café – good coffee, honest food, and a welcoming space.">
+    <title>Contact | Bean & Brew</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@200;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+    <header>
+        <div class="container nav">
+            <a class="logo" href="index.html">
+                <img src="img/logo.png" alt="Bean & Brew Logo">
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="events.html">Events</a></li>
+                <li class="dropdown">
+                    <a href="#">Menu ▾</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="drinks.html">Drinks</a></li>
+                        <li><a href="food.html">Food</a></li>
+                    </ul>
+                </li>
+                <li><a href="book.html" class="btn-outline">Book</a></li>
+            </ul>
+        </nav>
+        </div>
+    </header>
+
+<!-- HERO -->
+    <section class="section">
+        <div class="container contact-grid">
+            <div class="contact-intro">
+                <h1>Contact <br>Bean & Brew</h1>
+                <p>
+                    We'd love to hear from you and would very much appreciate your feedback.
+                    Please don't hesitate to reach out with any questions, concerns,
+                    or reservations you may have at any time.
+                    We're here to help and look forward to hearing from you.
+                </p>
+            </div>
+            <div class="contact-details">
+                <div class="contact-item">
+                    <h2>Email</h2>
+                    <a href="mailto:hello@beanandbrew.com">
+                        hello@beanandbrew.com
+                    </a>
+                </div>
+                <div class="contact-item">
+                    <h2>Phone</h2>
+                    <a href="tel:+4475550005550">
+                        +44 7555 000 5550
+                    </a>
+                </div>
+                <div class="contact-item">
+                    <h2>Visit</h2>
+                    <p>
+                        Paisley<br>
+                        Monday to Friday 7am–6pm<br>
+                        Saturday and Sunday 9am–5pm
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- MAP -->
+    <div class="map">
+        <div class="container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d71675.79363673719!2d-4.510548208367224!3d55.847595707492886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x488848c12dd36531%3A0xe6ef2c85a9703847!2sPaisley!5e0!3m2!1sen!2suk!4v1778448992002!5m2!1sen!2suk" 
+                width="600" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </div>
+    
+
+<!-- CONTACT FORM -->
+<section class="section">
+    <div class="container message-grid">
+        <div class="message-info">
+            <h2>Send a message</h2>
+            <p>Tell us what's on your mind.</p>
+        </div>
+        <form class="contact-form">
+            <div class="form-row">
+                <div>
+                    <label for="first-name">First name *</label>
+                    <input type="text"
+                        id="first-name"
+                        required>
+                </div>
+                <div>
+                    <label for="last-name">Last name</label>
+                    <input type="text"
+                        id="last-name">
+                </div>
+            </div>
+            <div class="form-row">
+                <div>
+                    <label for="email">Email *</label>
+                    <input type="email"
+                        id="email"
+                        required>
+                </div>
+                <div>
+                    <label for="phone">Phone number</label>
+                    <input type="tel"
+                        id="phone">
+                </div>
+            </div>
+            <div>
+                <label>What's your inquiry? *</label>
+                <select required>
+                    <option value="">Select topic</option>
+                    <option>General question</option>
+                    <option>Reservation</option>
+                    <option>Private event</option>
+                    <option>Feedback</option>
+                    <option>Partnership</option>
+                </select>
+            </div>
+            <div class="radio-group">
+                <p>How often do you visit?</p>
+                <div class="radio-grid">
+                    <label>
+                        <input type="radio"
+                            name="visit">
+                            Regular customer
+                    </label>
+                    <label>
+                        <input type="radio"
+                            name="visit">
+                            First time here
+                    </label>
+                    <label>
+                        <input type="radio"
+                            name="visit">
+                            Occasional visitor
+                    </label>
+                    <label>
+                        <input type="radio"
+                            name="visit">
+                            Special occasion
+                    </label>
+                    <label>
+                        <input type="radio"
+                            name="visit">
+                            Corporate event
+                    </label>
+                    <label>
+                        <input type="radio"
+                            name="visit">
+                            Other
+                    </label>
+                </div>
+            </div>
+            <div>
+                <label for="message">Message *</label>
+            <textarea id="message"
+                placeholder="Tell us more"
+                required></textarea>
+            </div>
+            <div class="checkbox">
+                <input type="checkbox" id="terms" required>
+                <label for="terms">
+                    I accept the <a href="#">Terms</a> *
+                </label>
+            </div>
+            <button type="submit" class="btn">Send</button>
+            <p id="success-message" style="display:none;">Thank you — we will be in touch within 48 hours.</p>
+            <script>
+                const form = document.querySelector(".contact-form");
+                const success = document.getElementById("success-message");
+                form.addEventListener("submit", function(event) {
+                event.preventDefault();
+                success.style.display = "block";
+                form.reset();
+                });
+            </script>
+        </form>
+    </div>
+</section>  
+
+<!-- FOOTER -->
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <a class="logo" href="index.html">
+                    <img src="img/logo.png" alt="Bean & Brew Logo">
+                </a>
+                <p class="slogan">Good coffee, honest company,<br>nothing else</p>
+                <div class="footer-buttons">
+                    <a href="drinks.html" class="btn">Drinks</a>
+                    <a href="food.html" class="btn-outline">Food</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About us</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="drinks.html">Drinks</a></li>
+                    <li><a href="food.html">Food</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <ul>
+                    <li><a href="book.html">Book a table</a></li>
+                    <li><a href="contact.html">Get in touch</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© 2026 Bean & Brew. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
